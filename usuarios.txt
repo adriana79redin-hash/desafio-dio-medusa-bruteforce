@@ -1,0 +1,4 @@
+kali
+admin
+root
+teste
